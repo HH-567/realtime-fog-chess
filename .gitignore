@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+_check.js
+_repo.json
+package-lock.json
